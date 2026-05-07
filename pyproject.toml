@@ -1,12 +1,12 @@
 [project]
 name = "pyargs"
-version = "0.0.0"
+version = "0.0.1"
 description = "A configargparse-based argparse replacement with YAML include support."
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [
-  { name = "pyargs contributors" }
+  { name = "Manel Fernandez", email = "manel.fernandez@gmail.com" }
 ]
 dependencies = [
   "configargparse>=1.7.1",
