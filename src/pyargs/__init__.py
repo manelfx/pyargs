@@ -2,7 +2,6 @@
 
 from importlib.metadata import PackageNotFoundError, version
 
-from .config_file import ConfigFile
 from .pyargs import ArgumentParser, ConfigFileParser, DeprecateAction, YAMLParser
 
 # module version
@@ -13,7 +12,6 @@ except PackageNotFoundError:  # pragma: no cover - fallback for editable/local u
 
 __all__ = [
     "ArgumentParser",
-    "ConfigFile",
     "ConfigFileParser",
     "DeprecateAction",
     "YAMLParser",
